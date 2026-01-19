@@ -1,0 +1,12 @@
+{
+  "name": "demotest",
+  "version": "1.0.0",
+  "description": "Demo de Test Opencode et exetension",
+  "license": "ISC",
+  "author": "Sahraoui59",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
